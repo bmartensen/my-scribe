@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Share overlay -->
+    <string name="status_preparing">Wird vorbereitet…</string>
+    <string name="status_decoding">Dekodiere Audio…</string>
+    <string name="status_downloading">Lade Modell… %1$d %%</string>
+    <string name="status_transcribing">Transkribiere… %1$d %%</string>
+    <string name="status_done">Fertig</string>
+    <string name="status_done_language">Fertig · %1$s</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_english">Englisch</string>
+    <string name="result_empty">Keine Sprache erkannt</string>
+    <string name="action_copy">Kopieren</string>
+    <string name="action_copied">Kopiert</string>
+    <string name="action_close">Schließen</string>
+    <string name="action_retry">Erneut versuchen</string>
+
+    <string name="error_no_audio">Teile eine Sprachnachricht, um sie zu transkribieren.</string>
+    <string name="error_unreadable">Die Sprachnachricht ließ sich nicht lesen.</string>
+    <string name="error_unsupported">Dieses Audioformat wird nicht unterstützt.</string>
+    <string name="error_empty_audio">Die Sprachnachricht ist leer.</string>
+    <string name="error_download">Modell-Download fehlgeschlagen. Prüfe die Verbindung.</string>
+    <string name="error_space">Zu wenig Speicher für das Modell.</string>
+    <string name="error_model">Das Modell ist beschädigt. Lösche es in My Scribe und lade es neu.</string>
+    <string name="error_transcription">Transkription fehlgeschlagen.</string>
+
+    <!-- Settings -->
+    <string name="settings_hint">Teile in WhatsApp oder einer anderen App eine Sprachnachricht mit My Scribe.</string>
+    <string name="settings_section_model">Modell</string>
+    <string name="model_base">Schnell</string>
+    <string name="model_small">Ausgewogen</string>
+    <string name="model_large">Genau</string>
+    <string name="model_installed">installiert</string>
+    <string name="model_downloading">Wird geladen… %1$d %%</string>
+    <string name="model_failed">Download fehlgeschlagen</string>
+    <string name="action_download">Herunterladen</string>
+    <string name="action_cancel_download">Download abbrechen</string>
+    <string name="action_delete_model">Modell löschen</string>
+    <string name="delete_model_title">Modell löschen?</string>
+    <string name="delete_model_message">%1$s wird von diesem Gerät entfernt und bei Bedarf neu geladen.</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="settings_section_language">Sprache</string>
+    <string name="default_language">Standardsprache</string>
+    <string name="default_language_summary">Auto erkennt Deutsch und Englisch</string>
+    <string name="settings_section_info">Info</string>
+    <string name="about_title">Über My Scribe</string>
+    <string name="about_summary">Version %1$s · Lizenzen</string>
+    <string name="about_text">My Scribe transkribiert geteilte Sprachnachrichten auf diesem Gerät. Audio und Text verlassen das Gerät nie; das Internet wird nur einmal zum Laden eines Modells genutzt.</string>
+    <string name="about_licenses">Open-Source-Lizenzen</string>
+    <string name="action_done">Fertig</string>
+</resources>

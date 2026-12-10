@@ -1,0 +1,37 @@
+name: Bug report
+description: Something in My Scribe does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a problem. English or German are both fine. Please do not attach voice messages or transcripts of other people.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown under About My Scribe.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Phone model, Android version, the selected model and the app the message was shared from.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open …\n2. Click …"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs
+      description: Optional.

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 10 and 11: settings are backed up; models are large and downloaded again. Keep in sync with
+     data_extraction_rules.xml. -->
+<full-backup-content>
+    <exclude domain="file" path="models/" />
+</full-backup-content>

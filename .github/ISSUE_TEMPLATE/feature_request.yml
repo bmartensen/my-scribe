@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an idea that makes My Scribe more useful.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: My Scribe transcribes shared voice messages on the phone, without any cloud service. It deliberately stays a single, fast step after sharing.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: The situation or problem, rather than a specific solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: How it could work. Products you know that solve it well are welcome.

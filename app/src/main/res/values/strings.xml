@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">My Scribe</string>
+
+    <!-- Share overlay -->
+    <string name="status_preparing">Preparing…</string>
+    <string name="status_decoding">Decoding audio…</string>
+    <string name="status_downloading">Downloading model… %1$d %%</string>
+    <string name="status_transcribing">Transcribing… %1$d %%</string>
+    <string name="status_done">Done</string>
+    <string name="status_done_language">Done · %1$s</string>
+    <string name="language_german">German</string>
+    <string name="language_english">English</string>
+    <string name="result_empty">No speech recognized</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copied">Copied</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Try again</string>
+    <string name="language_auto" translatable="false">Auto</string>
+    <string name="language_de" translatable="false">DE</string>
+    <string name="language_en" translatable="false">EN</string>
+
+    <string name="error_no_audio">Share a voice message to transcribe it.</string>
+    <string name="error_unreadable">The voice message could not be read.</string>
+    <string name="error_unsupported">This audio format is not supported.</string>
+    <string name="error_empty_audio">The voice message is empty.</string>
+    <string name="error_download">Model download failed. Check the connection.</string>
+    <string name="error_space">Not enough storage for the model.</string>
+    <string name="error_model">The model is damaged. Delete it in My Scribe and download it again.</string>
+    <string name="error_transcription">Transcription failed.</string>
+
+    <!-- Settings -->
+    <string name="settings_hint">In WhatsApp or another app, share a voice message with My Scribe.</string>
+    <string name="settings_section_model">Model</string>
+    <string name="model_base">Fast</string>
+    <string name="model_small">Balanced</string>
+    <string name="model_large">Accurate</string>
+    <string name="model_installed">installed</string>
+    <string name="model_downloading">Downloading… %1$d %%</string>
+    <string name="model_failed">Download failed</string>
+    <string name="action_download">Download</string>
+    <string name="action_cancel_download">Cancel download</string>
+    <string name="action_delete_model">Delete model</string>
+    <string name="delete_model_title">Delete model?</string>
+    <string name="delete_model_message">%1$s is removed from this phone. It is downloaded again when needed.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="settings_section_language">Language</string>
+    <string name="default_language">Default language</string>
+    <string name="default_language_summary">Auto recognizes German and English</string>
+    <string name="settings_section_info">Info</string>
+    <string name="about_title">About My Scribe</string>
+    <string name="about_summary">Version %1$s · licenses</string>
+    <string name="about_text">My Scribe transcribes shared voice messages on this phone. Audio and text never leave the device; the internet is only used once to download a model.</string>
+    <string name="about_licenses">Open-source licenses</string>
+    <string name="action_done">Done</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An ivory speech bubble in which a waveform turns into lines of text, inside the 66 dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt" android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M40,33h28a9,9 0,0 1,9 9v18a9,9 0,0 1,-9 9h-17l-14,10l3,-10a9,9 0,0 1,-9 -9v-18a9,9 0,0 1,9 -9z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="54" android:startY="33"
+                android:endX="54" android:endY="79" android:startColor="#FBF6EC" android:endColor="#E4D9C4" />
+        </aapt:attr>
+    </path>
+    <path android:strokeColor="#2A3038" android:strokeWidth="2.6" android:strokeLineCap="round"
+        android:pathData="M38.5,48v6M42.5,44v14M46.5,47v8" />
+    <path android:strokeColor="#2A3038" android:strokeWidth="2.6" android:strokeLineCap="round"
+        android:pathData="M52,45h17M52,51h13M52,57h9" />
+    <path android:fillColor="#E53935" android:pathData="M70,57m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+</vector>

@@ -1,0 +1,14 @@
+# Durable decisions
+
+Newest dated group first. Entries describe choices that currently govern the project, each with its reason; detailed behavior belongs in requirements and topic pages. A superseded decision is folded into its replacement.
+
+## 2026-12-10
+
+- **whisper.cpp on the CPU, vendored:** whisper.cpp v1.9.6 runs fully on the phone with good German and English quality and an MIT license. It is vendored unmodified (only the files the CPU build needs) instead of a submodule or a download at build time, so the repository builds offline and every release carries its complete source. GPU and NPU backends are left out: they need vendor drivers and add size for uncertain gains on phones.
+- **ggml CPU variants loaded at runtime:** ggml builds one CPU backend per Android ARM feature level (NEON baseline up to dot product, FP16, int8 matmul, SVE/SME) and loads the best the phone supports. A single build for the oldest phones would be about twice as slow on current ones, and a build for current ones would crash on older ones. The libraries are extracted at installation (`useLegacyPackaging`), because ggml looks for them in the native library directory.
+- **Platform decoding without FFmpeg:** MediaExtractor and MediaCodec decode Ogg/Opus from Android 10 on, which matches the minimum API, so no codec library is bundled. Decoded buffers are mixed to mono and resampled to 16 kHz as they arrive, with a polyphase windowed-sinc filter that removes everything above 7.6 kHz before downsampling; the result is kept in native memory, so long messages do not hit the Java heap limit and reach whisper.cpp without a copy.
+- **Auto means German or English:** Whisper's own detection may choose a third language for accented speech or short messages. Auto therefore compares only the German and English probabilities of the first 30 seconds.
+- **Against hallucinations in pauses:** no-speech threshold 0.6, blank and non-speech tokens suppressed, entropy and log-probability fallbacks, and no earlier text as prompt (`no_context`), which keeps a repetition loop from carrying over into the next window.
+- **Decode first, then download:** a shared message is decoded before a missing model is downloaded, so an unsupported file is reported at once instead of after a download of hundreds of megabytes.
+- **Downloads in the application scope:** a model download belongs to the app, not to the screen, so closing the sheet or settings does not lose it, and a sheet opened later joins the running download. A foreground service was not needed for the first version; an interrupted download resumes.
+- **Design and conventions of My Audio:** same theme (Material 3, dynamic colors), settings as list entries with section labels, the graphite launcher backdrop, package `com.martensening.*` with a separate debug application ID, version in `gradle.properties`, `licenses/` inventory shown in About, MIT license. The sheet has only the three actions the task needs.

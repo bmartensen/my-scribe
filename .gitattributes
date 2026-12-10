@@ -1,0 +1,2 @@
+# Store text with LF in the repository; checkouts follow each developer's settings.
+* text=auto

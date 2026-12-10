@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Silhouette of the launcher symbol for themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#FF000000" android:strokeWidth="3" android:strokeLineJoin="round"
+        android:pathData="M40,33h28a9,9 0,0 1,9 9v18a9,9 0,0 1,-9 9h-17l-14,10l3,-10a9,9 0,0 1,-9 -9v-18a9,9 0,0 1,9 -9z" />
+    <path android:strokeColor="#FF000000" android:strokeWidth="2.6" android:strokeLineCap="round"
+        android:pathData="M38.5,48v6M42.5,44v14M46.5,47v8M52,45h17M52,51h13M52,57h9" />
+</vector>
