@@ -45,7 +45,7 @@ The debug app is installed next to a release build. `adb` is in the SDK's `platf
 The release itself follows [branches and releases](repository-rules.md#branches-and-releases). After the tag:
 
 1. Raise `myScribe.versionName` and `myScribe.versionCode` in `gradle.properties` beforehand; build the signed APK from the tagged merge commit with `./gradlew :app:assembleRelease`.
-2. On explicit request, attach the APK and its SHA-256 to a GitHub release of the tag. The app is not in a store.
+2. On explicit request, attach the APK and its SHA-256 to a GitHub release of the tag.
 
 ## Signing
 

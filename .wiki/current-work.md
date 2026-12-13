@@ -4,7 +4,7 @@ The current state of the product and the repository. Open work is in [GitHub Iss
 
 ## Release
 
-**My Scribe 0.1.0**, not yet released. First version: share target with immediate transcription, model management and default language.
+**My Scribe 0.2.0**, not yet released. Share target with immediate on-device transcription, model management, default language and abstract chat-bubble logo.
 
 ## Implemented state
 

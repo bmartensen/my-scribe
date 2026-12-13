@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Share a voice message. Read it.</b><br>
-  Offline transcription of WhatsApp voice messages on Android – German and English, no cloud.
+  On-device transcription of voice messages on Android – German and English.
 </p>
 
 <p align="center">
@@ -15,19 +15,19 @@
   <a href="LICENSE">MIT License</a>
 </p>
 
-In WhatsApp (or any other app), tap **Share → My Scribe** on a voice message. A sheet opens over the chat and the text appears as it is recognized; there is nothing else to tap. Copy it, switch the language between **Auto**, **DE** and **EN** if it was misheard, or close.
+Share a voice message from WhatsApp or another app with **My Scribe**. A sheet opens over the chat and streams the recognized text right away. Copy it, switch between **Auto**, **DE** and **EN**, or close.
 
 ## Features
 
-- **Zero clicks after sharing** – decoding and transcription start immediately, with a progress bar and text streaming in segment by segment.
-- **100 % on the phone** – [whisper.cpp](https://github.com/ggml-org/whisper.cpp) runs on the CPU; audio and text never leave the device. The internet is only used once to download a model.
-- **German and English** – Auto picks the likelier of the two; DE and EN force one.
-- **Long messages** – 10–20 minutes, with the screen kept on while the sheet works.
+- **Instant start** – decoding and transcription begin as soon as a message is shared, with progress and streaming text.
+- **On-device speech recognition** – [whisper.cpp](https://github.com/ggml-org/whisper.cpp) runs directly on the phone's CPU.
+- **German and English** – Auto picks the likelier of the two; DE and EN select one directly.
+- **Long messages** – supports 10–20 minute recordings and keeps the screen awake while working.
 - **Three models** – fast, balanced or accurate, downloaded and verified on demand.
 
 ## Install (sideload with ADB)
 
-My Scribe is not in a store. On a 64-bit Android phone with Android 10 or newer:
+On a 64-bit Android phone with Android 10 or newer:
 
 1. Enable **Developer options → USB debugging** and connect the phone.
 2. Build the APK (below) or take it from a release, then:

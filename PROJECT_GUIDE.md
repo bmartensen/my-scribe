@@ -3,9 +3,9 @@
 What is specific to My Scribe. The shared policy is `AGENTS_GUIDE.md`, which comes from the [harness](.agents/harness.md) at the version recorded there; this guide adds to it and states deliberate deviations with their reason. Keep it short: knowledge belongs in `.wiki/`, open work in GitHub Issues.
 
 ## Product Direction
-- **My Scribe** transcribes voice messages shared from WhatsApp or any other app, offline on the phone. Share → My Scribe, and the text appears in a bottom sheet over the sharing app without a further tap. It deliberately stays a single step: no history, no accounts, no cloud services or API tokens; the network is used only to download a Whisper model once.
-- Priorities: privacy (audio and text never leave the device) first, then zero clicks and fast readable text, then accuracy, then appearance.
-- Android only (Kotlin, Jetpack Compose, Material 3, minimum Android 10 / API 29, arm64-v8a). Speech recognition is whisper.cpp through a small JNI layer; audio decoding uses Android's MediaExtractor/MediaCodec, no FFmpeg.
+- **My Scribe** transcribes voice messages shared from WhatsApp or another app directly on the phone. Share → My Scribe, and the text streams into a bottom sheet over the sharing app. It stays a single step with local speech recognition and one-time Whisper model downloads.
+- Priorities: on-device privacy first, then instant start and fast readable text, then accuracy, then appearance.
+- Android only (Kotlin, Jetpack Compose, Material 3, minimum Android 10 / API 29, arm64-v8a). Speech recognition runs via whisper.cpp through a small JNI layer; audio decoding uses Android's MediaExtractor/MediaCodec.
 - Design follows My Audio: Material 3 with dynamic colors, light and dark, plain list settings with section labels, Material icons and the graphite launcher backdrop. Interface languages are German and English ([interface text](.wiki/interface-text.md)).
 
 ## Issue Labels
@@ -17,7 +17,7 @@ The harness labels are in `.wiki/repository-rules.md#issues`. Project labels, sy
 | `audio` | `d93f0b` | Decoding, resampling and shared formats |
 
 ## Repository
-- Visibility: private. Branch protection: by convention, because GitHub's free plan offers none for private repositories; `main` changes only through release pull requests from `develop`, and `develop` is never force-pushed or deleted.
+- Visibility: public. Branch protection follows [repository rules](.wiki/repository-rules.md#branches-and-releases): `main` changes only through release pull requests from `develop`, and `develop` is never force-pushed or deleted.
 - Push owners: `https://github.com/bmartensen/`.
 
 ## Builds and Releases

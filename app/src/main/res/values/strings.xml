@@ -30,7 +30,7 @@
     <string name="error_transcription">Transcription failed.</string>
 
     <!-- Settings -->
-    <string name="settings_hint">In WhatsApp or another app, share a voice message with My Scribe.</string>
+    <string name="settings_hint">Share a voice message from WhatsApp or other apps to transcribe it.</string>
     <string name="settings_section_model">Model</string>
     <string name="model_base">Fast</string>
     <string name="model_small">Balanced</string>
@@ -51,7 +51,9 @@
     <string name="settings_section_info">Info</string>
     <string name="about_title">About My Scribe</string>
     <string name="about_summary">Version %1$s · licenses</string>
-    <string name="about_text">My Scribe transcribes shared voice messages on this phone. Audio and text never leave the device; the internet is only used once to download a model.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_author">Author: Bjoern Martensen</string>
+    <string name="about_text">My Scribe transcribes shared voice messages on this phone.</string>
     <string name="about_licenses">Open-source licenses</string>
     <string name="action_done">Done</string>
 </resources>

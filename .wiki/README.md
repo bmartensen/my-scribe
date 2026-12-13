@@ -5,7 +5,7 @@ Product knowledge and durable decisions for My Scribe. Open work, feature reques
 | Page | Purpose |
 |---|---|
 | [Current work](current-work.md) | Implemented state, verification and limits |
-| [Requirements](app-requirements.md) | Agreed product behavior and explicit exclusions |
+| [Requirements](app-requirements.md) | Agreed product behavior |
 | [Decisions](decisions.md) | Durable choices and reasons, newest first |
 | [Development](development.md) | Build, test and verification commands, publishing |
 | [Transcription](transcription.md) | Audio pipeline, whisper.cpp integration, models and parameters |

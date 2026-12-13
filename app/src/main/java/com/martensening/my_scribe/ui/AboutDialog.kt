@@ -1,6 +1,7 @@
 package com.martensening.my_scribe.ui
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
@@ -59,9 +60,19 @@ fun AboutDialog(version: String, onDismiss: () -> Unit) {
         },
         title = { Text(stringResource(R.string.app_name)) },
         text = {
-            Column {
-                Text("Version $version", style = MaterialTheme.typography.labelLarge)
-                Text(stringResource(R.string.about_text), modifier = Modifier.heightIn(min = 0.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Column {
+                    Text(
+                        stringResource(R.string.about_version, version),
+                        style = MaterialTheme.typography.labelLarge,
+                    )
+                    Text(
+                        stringResource(R.string.about_author),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Text(stringResource(R.string.about_text))
             }
         },
         confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.action_done)) } },

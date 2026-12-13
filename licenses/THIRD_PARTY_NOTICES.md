@@ -13,5 +13,5 @@ This inventory lives in the repository's licenses/ directory beside the full tex
 
 - **Kotlin standard library** and **kotlinx.coroutines** (1.10.2): JetBrains s.r.o. and contributors, Apache-2.0 (licenses/Apache-2.0.txt).
 - **Jetpack Compose** (BOM 2026.09.00, Material 3) and **AndroidX** activity, core and lifecycle libraries with their transitive AndroidX dependencies: The Android Open Source Project, Apache-2.0.
-- **Material Icons** by Google: the interface icons (vector drawables under app/src/main/res/drawable/ic_*.xml, except the launcher icon) are taken from Google's Material icon set, Apache-2.0. The launcher artwork is an original My Scribe design.
+- **Material Icons** by Google: the interface icons (vector drawables under app/src/main/res/drawable/ic_*.xml, except the launcher icon and app logo) are taken from Google's Material icon set, Apache-2.0. The launcher artwork and app logo are original My Scribe designs.
 - **Android LLVM/libc++ runtime** (libc++_shared.so): LLVM contributors and the additional authors named in licenses/android-llvm-NOTICE.txt, Apache-2.0 with LLVM exceptions and the included third-party notices. The notice is taken from NDK 30.0.16248370.

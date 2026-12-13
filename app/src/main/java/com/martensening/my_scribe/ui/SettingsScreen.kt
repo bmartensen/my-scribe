@@ -210,7 +210,7 @@ private fun SettingsScreenPreview() {
                     WhisperModel.SMALL to ModelStatus.Installed,
                     WhisperModel.LARGE_TURBO to ModelStatus.Downloading(0.34f),
                 ),
-                version = "0.1.0",
+                version = "0.2.0",
             ),
             {}, {}, {}, {}, {}
         )
