@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="16 16 76 76" role="img" aria-label="My Scribe logo">
+  <defs>
+    <clipPath id="icon-frame">
+      <rect x="16" y="16" width="76" height="76" rx="18" ry="18" />
+    </clipPath>
+    <clipPath id="front-bubble-clip">
+      <path d="M45,36 H58 A16,16 0 0 1 74,52 V56 A16,16 0 0 1 58,72 H40.5 C36.2,72 33.2,73.7 30.8,75.2 C29.6,75.9 28.6,75.0 29.0,73.6 C29.8,70.4 29.0,65.5 29.0,52.0 A16,16 0 0 1 45,36 Z" />
+    </clipPath>
+    <linearGradient id="graphite-bg" x1="54" y1="16" x2="54" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272C33" />
+      <stop offset="100%" stop-color="#0B0E12" />
+    </linearGradient>
+    <linearGradient id="echo-bubble" x1="42" y1="30" x2="78" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A8B4C6" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#627082" stop-opacity="0.20" />
+    </linearGradient>
+    <linearGradient id="ivory-bubble" x1="42" y1="36" x2="60" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDFAF4" />
+      <stop offset="100%" stop-color="#E4D9C6" />
+    </linearGradient>
+    <linearGradient id="coral-dot" x1="62" y1="54.9" x2="66.2" y2="59.1" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F25652" />
+      <stop offset="100%" stop-color="#D62C29" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#icon-frame)">
+    <!-- Graphite backdrop shared with My Audio -->
+    <rect x="16" y="16" width="76" height="76" fill="url(#graphite-bg)" />
+
+    <!-- Secondary translucent abstract echo bubble -->
+    <path d="M53,30 H71 A7,7 0 0 1 78,37 V48 A14,14 0 0 1 64,62 H53 A14,14 0 0 1 39,48 V44 A14,14 0 0 1 53,30 Z"
+          fill="url(#echo-bubble)" />
+
+    <!-- Primary sculpted ivory chat bubble -->
+    <path d="M45,36 H58 A16,16 0 0 1 74,52 V56 A16,16 0 0 1 58,72 H40.5 C36.2,72 33.2,73.7 30.8,75.2 C29.6,75.9 28.6,75.0 29.0,73.6 C29.8,70.4 29.0,65.5 29.0,52.0 A16,16 0 0 1 45,36 Z"
+          fill="url(#ivory-bubble)" />
+
+    <!-- Subtle architectural surface fold -->
+    <g clip-path="url(#front-bubble-clip)">
+      <path d="M26,64 C42,64 54,49 78,49 V78 H26 Z" fill="#141A22" fill-opacity="0.07" />
+    </g>
+
+    <!-- Voice pulse turning into lines of text -->
+    <g fill="none" stroke="#1A1F26" stroke-width="3.6" stroke-linecap="round">
+      <path d="M39.6,51.8 V56.2" />
+      <path d="M45.4,48.4 V59.6" />
+      <path d="M52.4,50.0 H64.4" />
+      <path d="M52.4,57.0 H58.0" />
+    </g>
+
+    <!-- Coral accent dot -->
+    <circle cx="64.1" cy="57.0" r="2.1" fill="url(#coral-dot)" />
+  </g>
+
+  <!-- Subtle rim for legibility on dark surfaces -->
+  <rect x="16.5" y="16.5" width="75" height="75" rx="17.5" ry="17.5"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+</svg>

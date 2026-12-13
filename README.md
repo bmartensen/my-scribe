@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="My Scribe logo" width="120">
+</p>
+
 <h1 align="center">My Scribe</h1>
 
 <p align="center">

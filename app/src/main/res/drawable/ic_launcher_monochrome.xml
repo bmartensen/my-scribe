@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Silhouette of the launcher symbol for themed icons. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp"
-    android:viewportWidth="108" android:viewportHeight="108">
-    <path android:strokeColor="#FF000000" android:strokeWidth="3" android:strokeLineJoin="round"
-        android:pathData="M40,33h28a9,9 0,0 1,9 9v18a9,9 0,0 1,-9 9h-17l-14,10l3,-10a9,9 0,0 1,-9 -9v-18a9,9 0,0 1,9 -9z" />
-    <path android:strokeColor="#FF000000" android:strokeWidth="2.6" android:strokeLineCap="round"
-        android:pathData="M38.5,48v6M42.5,44v14M46.5,47v8M52,45h17M52,51h13M52,57h9" />
+<!-- Monochrome silhouette of the abstract chat-bubble logo for Android themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:translateX="2.5"
+        android:translateY="-0.5">
+        <!-- Solid sculpted chat bubble with even-odd cutouts for the voice pulse, text lines and dot -->
+        <path
+            android:fillColor="#FF000000"
+            android:fillType="evenOdd"
+            android:pathData="M45,36 H58 A16,16 0 0 1 74,52 V56 A16,16 0 0 1 58,72 H40.5 C36.2,72 33.2,73.7 30.8,75.2 C29.6,75.9 28.6,75.0 29.0,73.6 C29.8,70.4 29.0,65.5 29.0,52.0 A16,16 0 0 1 45,36 Z M37.8,51.8 a1.8,1.8 0 0,1 3.6,0 v4.4 a1.8,1.8 0 0,1 -3.6,0 Z M43.6,48.4 a1.8,1.8 0 0,1 3.6,0 v11.2 a1.8,1.8 0 0,1 -3.6,0 Z M52.4,48.2 h12.0 a1.8,1.8 0 0,1 0,3.6 h-12.0 a1.8,1.8 0 0,1 0,-3.6 Z M52.4,55.2 h5.6 a1.8,1.8 0 0,1 0,3.6 h-5.6 a1.8,1.8 0 0,1 0,-3.6 Z M64.1,54.9 a2.1,2.1 0 1,1 0,4.2 a2.1,2.1 0 1,1 0,-4.2 Z" />
+    </group>
 </vector>
