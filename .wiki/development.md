@@ -22,11 +22,12 @@ From the repository root, in PowerShell or a POSIX shell:
 ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
 ```
 
-- `:app:assembleDebug` builds `app/build/outputs/apk/debug/app-debug.apk`, including whisper.cpp and the seven ggml CPU backends (the first native build takes a few minutes).
+- `:app:assembleDebug` builds `app/build/outputs/apk/debug/app-debug.apk` and copies it to `.work/MyScribe-<version>-debug.apk`, including whisper.cpp and the seven ggml CPU backends (the first native build takes a few minutes).
+- `:app:assembleRelease` builds `app/build/outputs/apk/release/app-release.apk` and copies it to `.work/MyScribe-<version>.apk` (or `.work/MyScribe-<version>-unsigned.apk` when signing is not configured).
 - `:app:testDebugUnitTest` runs the JVM tests listed in [current work](current-work.md#verification).
 - `:app:lintDebug` writes `app/build/reports/lint-results-debug.html`.
 
-Outputs, logs and test material (voice messages, transcripts) stay in the ignored `.work/`.
+Exported APKs, logs and test material (voice messages, transcripts) stay in the ignored `.work/`.
 
 ## Install on a phone
 

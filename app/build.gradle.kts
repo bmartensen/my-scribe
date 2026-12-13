@@ -1,3 +1,5 @@
+import com.android.build.api.artifact.SingleArtifact
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
@@ -115,8 +117,31 @@ dependencies {
 }
 
 // The debug app is com.martensening.my_scribe_debug; applicationIdSuffix cannot form it.
+// Built APKs are also copied with the version name into the ignored .work/ directory.
+val appVersion = providers.gradleProperty("myScribe.versionName").get()
+val workDir = rootProject.layout.projectDirectory.dir(".work")
 androidComponents {
     onVariants(selector().withBuildType("debug")) { variant ->
         variant.applicationId.set("com.martensening.my_scribe_debug")
+    }
+    onVariants { variant ->
+        val variantName = variant.name.replaceFirstChar { it.uppercase() }
+        val isDebug = variant.buildType == "debug"
+        val apkDir = variant.artifacts.get(SingleArtifact.APK)
+        val exportTask = tasks.register<Copy>("export${variantName}Apk") {
+            from(apkDir)
+            include("*.apk")
+            into(workDir)
+            rename { fileName ->
+                when {
+                    isDebug -> "MyScribe-$appVersion-debug.apk"
+                    fileName.contains("unsigned", ignoreCase = true) -> "MyScribe-$appVersion-unsigned.apk"
+                    else -> "MyScribe-$appVersion.apk"
+                }
+            }
+        }
+        tasks.matching { it.name == "assemble$variantName" }.configureEach {
+            finalizedBy(exportTask)
+        }
     }
 }
