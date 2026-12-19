@@ -79,7 +79,7 @@ The first native build compiles whisper.cpp with seven ARM CPU variants and take
 
 Report bugs and request features as [issues](https://github.com/bmartensen/my-scribe/issues/new/choose); open work is tracked there too. A larger change starts from an issue that explains why it is made. Development happens on `develop`; `main` holds the latest release. Project knowledge lives in the [wiki](.wiki/README.md); please read the [collaboration principles](.wiki/collaboration.md) first.
 
-[`AGENTS_GUIDE.md`](AGENTS_GUIDE.md) is the shared policy for contributors and coding assistants and [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md) what is specific to My Scribe (`AGENTS.md`, `CLAUDE.md` and `GEMINI.md` point to both); three shared workflows (`start`, `grill-me`, `wrap`) live in [`.agents/`](.agents/README.md). They come from the [harness](https://github.com/bmartensen/harness) at the version recorded in [`.agents/harness.md`](.agents/harness.md).
+[`AGENTS.md`](AGENTS.md) is the shared policy for contributors and coding assistants and [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md) adds what is specific to My Scribe (`CLAUDE.md` and `GEMINI.md` import both); five shared workflows (`start`, `decide`, `wrap`, `release`, `publish`) live in [`.agents/`](.agents/README.md). They come from the [harness](https://github.com/bmartensen/harness) at the version recorded in [`.agents/harness.md`](.agents/harness.md).
 
 ## License and credits
 

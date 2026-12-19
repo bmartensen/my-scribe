@@ -14,7 +14,7 @@ How to set up, build, test and publish My Scribe. Rules for branches, releases a
 
 The versions are pinned in `app/build.gradle.kts`. Point Gradle to the SDK with the ignored `local.properties` (`sdk.dir=…`) or `ANDROID_HOME`. Missing packages are installed explicitly with the SDK Manager of Android Studio or `sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;30.0.16248370" "cmake;4.1.2"`; accepting the licenses is a separate, deliberate step.
 
-## Build and test
+## Checks
 
 From the repository root, in PowerShell or a POSIX shell:
 
@@ -41,12 +41,19 @@ adb logcat -s MyScribeWhisper
 
 The debug app is installed next to a release build. `adb` is in the SDK's `platform-tools`. Never uninstall a user's release app to make an installation pass.
 
-## Publishing a version
+## Release
 
-The release itself follows [branches and releases](repository-rules.md#branches-and-releases). After the tag:
+Steps run on `develop` by `release` before opening `Release <version>` (no external upload):
 
-1. Raise `myScribe.versionName` and `myScribe.versionCode` in `gradle.properties` beforehand; build the signed APK from the tagged merge commit with `./gradlew :app:assembleRelease`.
-2. On explicit request, attach the APK and its SHA-256 to a GitHub release of the tag.
+1. Raise `myScribe.versionName` and `myScribe.versionCode` in `gradle.properties`, and update `CHANGELOG.md` and [current work](current-work.md).
+2. Run [Checks](#checks) (`./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug`) and [publication checks](publication-checks.md).
+3. Cut `Release <version>` (`develop` → `main`), tag `v<version>` on the merge commit, and sync back into `develop`.
+
+## Publish
+
+### `github` (automated)
+1. Check out the tagged merge commit `v<version>` and build the signed APK: `./gradlew :app:assembleRelease` (writes `.work/MyScribe-<version>.apk`).
+2. Compute the SHA-256 checksum and publish the GitHub release for `v<version>` with the changelog entry, APK and checksum attached.
 
 ## Signing
 

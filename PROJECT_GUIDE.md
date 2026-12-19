@@ -1,12 +1,16 @@
 # Project Guide
 
-What is specific to My Scribe. The shared policy is `AGENTS_GUIDE.md`, which comes from the [harness](.agents/harness.md) at the version recorded there; this guide adds to it and states deliberate deviations with their reason. Keep it short: knowledge belongs in `.wiki/`, open work in GitHub Issues.
+What is specific to My Scribe. The shared Core policy is `AGENTS.md`, which comes from the [harness](.agents/harness.md) at the version recorded there; this guide adds to it, enables optional harness modules and states deliberate deviations with their reason. Keep it short: knowledge belongs in `.wiki/`, open work in GitHub Issues.
 
 ## Product Direction
 - **My Scribe** transcribes voice messages shared from WhatsApp or another app directly on the phone. Share → My Scribe, and the text streams into a bottom sheet over the sharing app. It stays a single step with local speech recognition and one-time Whisper model downloads.
 - Priorities: on-device privacy first, then instant start and fast readable text, then accuracy, then appearance.
 - Android only (Kotlin, Jetpack Compose, Material 3, minimum Android 10 / API 29, arm64-v8a). Speech recognition runs via whisper.cpp through a small JNI layer; audio decoding uses Android's MediaExtractor/MediaCodec.
 - Design follows My Audio: Material 3 with dynamic colors, light and dark, plain list settings with section labels, Material icons and the graphite launcher backdrop. Interface languages are German and English ([interface text](.wiki/interface-text.md)).
+
+## Harness
+- Enabled optional modules: `interface-text`, `signing-and-devices` (see `.agents/harness.md`).
+- Skill extensions: none.
 
 ## Issue Labels
 The harness labels are in `.wiki/repository-rules.md#issues`. Project labels, synced the same way (`.wiki/repository-rules.md#label-sync`):
@@ -31,5 +35,5 @@ The harness labels are in `.wiki/repository-rules.md#issues`. Project labels, sy
 - The license inventory is `licenses/THIRD_PARTY_NOTICES.md` with the full texts in `licenses/`; the app shows them under About. Update them in the same change as a dependency, vendored code or media.
 - Never version voice messages, transcripts or downloaded models; test material stays in the ignored `.work/`.
 
-## Deviations from AGENTS_GUIDE.md
+## Deviations from AGENTS.md
 - None.
