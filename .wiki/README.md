@@ -5,9 +5,9 @@ Product knowledge and durable decisions for My Scribe. Open work, feature reques
 | Page | Purpose |
 |---|---|
 | [Current work](current-work.md) | Implemented state, verification and limits |
-| [Requirements](app-requirements.md) | Agreed product behavior |
+| [Requirements](app-requirements.md) | Agreed product behavior and explicit scope boundaries |
 | [Decisions](decisions.md) | Durable choices and reasons, newest first |
-| [Development](development.md) | Build, test and verification commands, publishing |
+| [Development](development.md) | Setup, checks, release, publish and signing runbooks |
 | [Transcription](transcription.md) | Audio pipeline, whisper.cpp integration, models and parameters |
 | [Collaboration](collaboration.md) | Conduct, credits, assistants and privacy (harness Core) |
 | [Repository rules](repository-rules.md) | Branches, releases, issues, changelog and verification (harness Core) |
@@ -15,4 +15,4 @@ Product knowledge and durable decisions for My Scribe. Open work, feature reques
 | [Interface text](interface-text.md) | Checklist for labels, menus and dialogs (harness module) |
 | [Signing and devices](signing-and-devices.md) | Release signing and device installation rules (harness module) |
 
-Policy: [AGENTS.md](../AGENTS.md) and [PROJECT_GUIDE.md](../PROJECT_GUIDE.md). Shared skills and harness version: [.agents](../.agents/README.md). Version history: [changelog](../CHANGELOG.md).
+Pages marked (harness Core/module) come from the [harness](../.agents/harness.md) and change only through a harness update. Policy: [AGENTS.md](../AGENTS.md) and [PROJECT_GUIDE.md](../PROJECT_GUIDE.md). Shared skills and harness version: [.agents](../.agents/README.md). Version history: [changelog](../CHANGELOG.md). Licenses: [inventory](../licenses/THIRD_PARTY_NOTICES.md).

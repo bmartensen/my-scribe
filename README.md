@@ -20,66 +20,40 @@ Share a voice message from WhatsApp or another app with **My Scribe**. A sheet o
 ## Features
 
 - **Instant start** – decoding and transcription begin as soon as a message is shared, with progress and streaming text.
-- **On-device speech recognition** – [whisper.cpp](https://github.com/ggml-org/whisper.cpp) runs directly on the phone's CPU.
+- **On-device speech recognition** – [whisper.cpp](https://github.com/ggml-org/whisper.cpp) runs locally on 64-bit ARM phones (Android 10+).
 - **German and English** – Auto picks the likelier of the two; DE and EN select one directly.
-- **Long messages** – supports 10–20 minute recordings and keeps the screen awake while working.
-- **Three models** – fast, balanced or accurate, downloaded and verified on demand.
+- **Long messages** – handles 10–20 minute recordings and keeps the screen awake while working.
+- **Three models** – Fast (~60 MB), Balanced (~190 MB, default) and Accurate (~570 MB), downloaded on demand from the whisper.cpp repository on Hugging Face and verified by SHA-256.
 
-## Install (sideload with ADB)
+## Install
 
-On a 64-bit Android phone with Android 10 or newer:
+Install an APK from a release or build it from source (below) and sideload it on a 64-bit ARM phone running Android 10 or newer:
 
-1. Enable **Developer options → USB debugging** and connect the phone.
-2. Build the APK (below) or take it from a release, then:
+```sh
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+```
 
-   ```sh
-   adb devices
-   adb install -r app/build/outputs/apk/debug/app-debug.apk
-   ```
-
-3. Open **My Scribe (Debug)** once: it downloads the default model (about 190 MB, Wi-Fi recommended). Then share a voice message to it.
-
-The debug build is a separate app (`com.martensening.my_scribe_debug`) and can be installed next to a release build.
-
-## Models
-
-Choose the model in the app (launcher icon → **Modell / Model**). Selecting a model downloads it; the trash icon deletes it again.
-
-| Choice | File | Size | When |
-|---|---|---|---|
-| Ausgewogen / Balanced (default) | `ggml-small-q5_1.bin` | ~190 MB | Good balance of speed and accuracy |
-| Schnell / Fast | `ggml-base-q5_1.bin` | ~60 MB | Maximum speed, older phones |
-| Genau / Accurate | `ggml-large-v3-turbo-q5_0.bin` | ~570 MB | Maximum accuracy, needs a recent phone |
-
-Models come from the whisper.cpp model repository on Hugging Face and are checked by SHA-256. A voice message shared before a model is installed waits in the sheet and is transcribed right after the download.
+Open **My Scribe** once to download the default model (Wi-Fi recommended), then share a voice message to it. A message shared beforehand downloads the model and transcribes right after.
 
 ## Build from source
 
-Prerequisites: JDK 21, Android SDK platform 37.0 and build-tools 37.0.0, NDK 30.0.16248370 and CMake 4.1.2 (SDK packages). Point Gradle to the SDK with `local.properties` (`sdk.dir=…`) or `ANDROID_HOME`, then:
+Requires JDK 21 and the pinned Android SDK, NDK and CMake packages in `app/build.gradle.kts` (see [development](.wiki/development.md)). Point Gradle to the SDK with `local.properties` or `ANDROID_HOME`, then:
 
 ```sh
 ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug
 ```
 
-The first native build compiles whisper.cpp with seven ARM CPU variants and takes a few minutes. Details, release signing and device checks: [development](.wiki/development.md).
+Debug builds use Android's local debug key and install side by side with a release build. Details, release signing and device checks: [development](.wiki/development.md).
 
 ## Architecture
 
-| Path | Contents |
-|---|---|
-| [`app/src/main/java/.../share`](app/src/main/java/com/martensening/my_scribe/share/) | Share intent parsing |
-| [`app/src/main/java/.../audio`](app/src/main/java/com/martensening/my_scribe/audio/) | MediaCodec decoding, mono downmix, 16 kHz resampling |
-| [`app/src/main/java/.../engine`](app/src/main/java/com/martensening/my_scribe/engine/) | `TranscriptionEngine` and the whisper.cpp implementation |
-| [`app/src/main/java/.../model`](app/src/main/java/com/martensening/my_scribe/model/) | Model download, verification and deletion |
-| [`app/src/main/java/.../ui`](app/src/main/java/com/martensening/my_scribe/ui/) | Sheet, settings and the state machine |
-| [`app/src/main/cpp`](app/src/main/cpp/) | JNI bridge and vendored whisper.cpp |
-| [`.wiki/`](.wiki/README.md) | Requirements, decisions and the [transcription pipeline](.wiki/transcription.md) |
+One Android module (`:app`) in Kotlin and Jetpack Compose decodes shared audio through Android's `MediaExtractor`/`MediaCodec`, resamples it to 16 kHz mono in native memory and transcribes via [whisper.cpp](app/src/main/cpp/) over JNI. Pipeline, parameters and model hashes live in [transcription](.wiki/transcription.md).
 
 ## Contributing
 
-Report bugs and request features as [issues](https://github.com/bmartensen/my-scribe/issues/new/choose); open work is tracked there too. A larger change starts from an issue that explains why it is made. Development happens on `develop`; `main` holds the latest release. Project knowledge lives in the [wiki](.wiki/README.md); please read the [collaboration principles](.wiki/collaboration.md) first.
+Report bugs and request features as [issues](https://github.com/bmartensen/my-scribe/issues/new/choose); open work is tracked there too. Development happens on `develop`; `main` holds the latest release. Project knowledge lives in the [wiki](.wiki/README.md); please read the [collaboration principles](.wiki/collaboration.md) first.
 
-[`AGENTS.md`](AGENTS.md) is the shared policy for contributors and coding assistants and [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md) adds what is specific to My Scribe (`CLAUDE.md` and `GEMINI.md` import both); five shared workflows (`start`, `decide`, `wrap`, `release`, `publish`) live in [`.agents/`](.agents/README.md). They come from the [harness](https://github.com/bmartensen/harness) at the version recorded in [`.agents/harness.md`](.agents/harness.md).
+Contributor and assistant rules live in [`AGENTS.md`](AGENTS.md) and [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md), using the shared [harness](https://github.com/bmartensen/harness) ([`.agents/harness.md`](.agents/harness.md)).
 
 ## License and credits
 

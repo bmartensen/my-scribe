@@ -2,4 +2,4 @@ blank_issues_enabled: true
 contact_links:
   - name: README
     url: https://github.com/bmartensen/my-scribe#readme
-    about: Setup, installation and model choice.
+    about: Overview, installation and build instructions.
