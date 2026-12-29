@@ -14,6 +14,8 @@ Project runbooks for setup, checks, releases, publishing and signing of My Scrib
 
 Versions are pinned in `app/build.gradle.kts`. Point Gradle to the SDK via ignored `local.properties` (`sdk.dir=…`) or `ANDROID_HOME`. Install missing SDK packages explicitly with Android Studio's SDK Manager or `sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;30.0.16248370" "cmake;4.1.2"`; accepting licenses is a separate step.
 
+A fresh checkout or Git worktree has no `local.properties`: create it there or set `ANDROID_HOME`.
+
 ## Checks
 
 Run before committing (`wrap`) and before cutting a release (`release`):
@@ -51,7 +53,7 @@ Steps run on `develop` by `release` before opening `Release <version>` (no exter
 
 ## Publish
 
-Targets distributed from an already-tagged `v<version>` by `publish` (requires explicit confirmation):
+Targets that `release` offers after tagging `v<version>` (each needs explicit confirmation):
 
 ### `github` (automated)
 - **Artifacts:** `.work/MyScribe-<version>.apk` (signed) and `.work/MyScribe-<version>.apk.sha256`
