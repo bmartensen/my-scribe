@@ -1,3 +1,9 @@
+---
+type: Requirements
+title: Product requirements
+description: Agreed sharing, transcription, model and settings behavior, with scope boundaries.
+---
+
 # Product requirements
 
 Agreed behavior of My Scribe; open work is tracked in [issues](https://github.com/bmartensen/my-scribe/issues).

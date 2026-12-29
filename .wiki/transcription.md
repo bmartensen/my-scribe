@@ -1,3 +1,9 @@
+---
+type: Reference
+title: Transcription
+description: "How a voice message becomes text: audio pipeline, whisper.cpp integration, parameters and models."
+---
+
 # Transcription
 
 How a shared voice message becomes text. Agreed behavior is in [requirements](app-requirements.md), reasons in [decisions](decisions.md).

@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="CHANGELOG.md">Changelog</a> ·
-  <a href=".wiki/README.md">Wiki</a> ·
+  <a href=".wiki/index.md">Wiki</a> ·
   <a href="LICENSE">MIT License</a>
 </p>
 
@@ -51,7 +51,7 @@ One Android module (`:app`) in Kotlin and Jetpack Compose decodes shared audio t
 
 ## Contributing
 
-Report bugs and request features as [issues](https://github.com/bmartensen/my-scribe/issues/new/choose); open work is tracked there too. Development happens on `develop`; `main` holds the latest release. Project knowledge lives in the [wiki](.wiki/README.md); please read the [collaboration principles](.wiki/collaboration.md) first.
+Report bugs and request features as [issues](https://github.com/bmartensen/my-scribe/issues/new/choose); open work is tracked there too. Development happens on `develop`; `main` holds the latest release. Project knowledge lives in the [wiki](.wiki/index.md); please read the [collaboration principles](.wiki/collaboration.md) first.
 
 Contributor and assistant rules live in [`AGENTS.md`](AGENTS.md) and [`PROJECT_GUIDE.md`](PROJECT_GUIDE.md), using the shared [harness](https://github.com/bmartensen/harness) ([`.agents/harness.md`](.agents/harness.md)).
 

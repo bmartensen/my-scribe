@@ -1,6 +1,6 @@
 # Changelog
 
-User-visible changes by released version, newest first. Intermediate builds are folded into the next listed version. Current behavior is documented in the [wiki](.wiki/README.md).
+User-visible changes by released version, newest first. Intermediate builds are folded into the next listed version. Current behavior is documented in the [wiki](.wiki/index.md).
 
 ## 0.2.0
 

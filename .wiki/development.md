@@ -1,3 +1,9 @@
+---
+type: Runbook
+title: Development
+description: Setup, checks, phone installation, release, publish and signing runbooks.
+---
+
 # Development
 
 Project runbooks for setup, checks, releases, publishing and signing of My Scribe. Rules for branches, releases and verification are in [repository rules](repository-rules.md).

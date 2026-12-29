@@ -1,3 +1,9 @@
+---
+type: Status
+title: Current work
+description: Current version, implemented state, verification and known limits.
+---
+
 # Current work
 
 The current state of the product and the repository. Open work is in [GitHub Issues](https://github.com/bmartensen/my-scribe/issues), version history in the [changelog](../CHANGELOG.md).
