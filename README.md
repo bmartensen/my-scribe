@@ -5,7 +5,6 @@
 <h1 align="center">My Scribe</h1>
 
 <p align="center">
-  <b>Share a voice message. Read it.</b><br>
   On-device transcription of voice messages on Android – German and English.
 </p>
 
@@ -19,7 +18,7 @@ Share a voice message from WhatsApp or another app with **My Scribe**. A sheet o
 
 ## Features
 
-- **Instant start** – decoding and transcription begin as soon as a message is shared, with progress and streaming text.
+- **Instant start** – decoding and transcription begin as soon as a message is shared.
 - **On-device speech recognition** – [whisper.cpp](https://github.com/ggml-org/whisper.cpp) runs locally on 64-bit ARM phones (Android 10+).
 - **German and English** – Auto picks the likelier of the two; DE and EN select one directly.
 - **Long messages** – handles 10–20 minute recordings and keeps the screen awake while working.

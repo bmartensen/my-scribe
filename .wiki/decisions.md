@@ -8,6 +8,10 @@ description: Choices that currently govern the project and their reasons, newest
 
 Newest dated group first. Entries describe choices that currently govern the project, each with its reason; detailed behavior belongs in requirements and topic pages. A superseded decision is folded into its replacement.
 
+## 2026-12-30
+
+- **Sharing is the only way in:** My Scribe does not read messenger folders, for example to open the latest voice message from a Quick Settings tile. Each messenger decides where it stores voice messages and can change that at any time, while Android sharing works the same for all of them and hands over only the chosen message.
+
 ## 2026-12-10
 
 - **whisper.cpp on the CPU, vendored:** whisper.cpp v1.9.6 delivers solid German and English accuracy on-device under MIT. Vendoring the unmodified CPU subset instead of a submodule or build-time fetch keeps builds offline and every release self-contained. GPU/NPU backends are omitted because vendor drivers add size and fragility for uncertain gains on phones.
