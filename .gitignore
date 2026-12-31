@@ -50,3 +50,7 @@ google-services.json
 
 # Downloaded Whisper models are large and fetched by the app at runtime.
 *.bin
+
+# Local ticket drafts
+.ticket/
+.tickets/
